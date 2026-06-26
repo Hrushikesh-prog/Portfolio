@@ -1,0 +1,22 @@
+[
+  {
+    "id": "skill-1",
+    "category": "Languages",
+    "skills": ["Python", "Java", "C", "JavaScript", "SQL"]
+  },
+  {
+    "id": "skill-2",
+    "category": "Web Development",
+    "skills": ["MERN Stack (MongoDB, Express.js, React.js, Node.js)", "Flask"]
+  },
+  {
+    "id": "skill-3",
+    "category": "Cloud & Tools",
+    "skills": ["AWS", "Google Cloud", "Postman", "GitHub", "Figma", "Canva", "Apache Airflow", "BigQuery"]
+  },
+  {
+    "id": "skill-4",
+    "category": "Core Concepts",
+    "skills": ["Data Structures & Algorithms", "System Design", "AI/ML (Supervised Learning, NLP)"]
+  }
+]

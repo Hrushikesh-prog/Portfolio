@@ -1,0 +1,26 @@
+[
+  {
+    "id": "project-1",
+    "title": "Task Management Web App",
+    "description": "Challenge: Design a secure, multi-tenant workspace application that prevents unauthorized data access and handles high-frequency task updates.\nAction: Implemented robust JWT-based user authentication, built secure RESTful APIs with strict input validation, and established a scalable schema with user-specific isolation.\nResult: Achieved complete security protection across endpoints, resulting in a zero-leak environment supporting concurrent task manipulations and smooth UX.",
+    "tech": ["MongoDB", "Express.js", "React.js", "Node.js", "JWT", "REST APIs"],
+    "link": "https://github.com/hrushi1508/Taskmanagment_app",
+    "image": "/images/task_manager.png"
+  },
+  {
+    "id": "project-2",
+    "title": "GIVA Clone E-commerce Website",
+    "description": "Challenge: Build a fully functional, high-performance e-commerce prototype with complex product search, filtering, and shopping cart flows under tight timeline constraints.\nAction: Architected a modern React frontend integrated with a lightweight Flask backend, making a strategic decision to utilize structured JSON-based data management for rapid prototyping and simplified schema iteration.\nResult: Delivered a highly responsive e-commerce experience with zero database latency, validating modular UI components and core business logic in record time.",
+    "tech": ["React.js", "Flask", "REST APIs", "JSON", "JavaScript", "Python"],
+    "link": "https://github.com/hrushi1508/GIVACLone",
+    "image": "/images/giva_clone.png"
+  },
+  {
+    "id": "project-3",
+    "title": "Voice-Based Communication System",
+    "description": "Challenge: Create a low-latency, offline-first assistive device enabling voice communication without relying on internet connectivity.\nAction: Designed custom firmware in Embedded C for Arduino microcontrollers, integrated NRF wireless communication protocols, and optimized low-level hardware interrupts for offline voice-recognition modules.\nResult: Produced a fully functional, low-latency communication system that processes commands offline with high accuracy and minimal power consumption.",
+    "tech": ["Arduino", "NRF Module", "Voice Recognition", "Embedded C"],
+    "link": "https://github.com/hrushi1508/Voice-Based-communication-System-for-Blind",
+    "image": "/images/voice_system.png"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "exp-1",
+    "role": "AI Software Engineer (Part-Time Intern)",
+    "company": "TuringIQ",
+    "period": "May 2026 – Present",
+    "description": "• Build intelligent workflows using Google Cloud and Anthropic's Claude LLM.\n• Aggregate and analyze real-time marketing data from cross-platform APIs (Facebook, TikTok, Apple Ads, etc.).\n• Lead system upgrades for API compatibility and manage deprecation cycles.\n• Develop technical onboarding curricula to mentor incoming engineers.",
+    "tech": ["Anthropic LLMs", "Claude", "GCP", "Python", "API Migration"]
+  },
+  {
+    "id": "exp-2",
+    "role": "UI/UX Remote Intern",
+    "company": "Cothon Solutions",
+    "period": "Aug 2025 – Sep 2025",
+    "description": "• Designed responsive prototypes in Figma focused on visual hierarchy and user-centered design.",
+    "tech": ["Figma", "UI/UX Design", "Wireframing", "Interaction Design"]
+  },
+  {
+    "id": "exp-3",
+    "role": "Academic Projects & Technical Involvement",
+    "company": "VIT-AP University",
+    "period": "2023 - Present",
+    "description": "Developed multiple full-stack applications incorporating authentication systems and database integration. Actively contributed to technical initiatives as a member of NGC, Q-HUB, and the Entrepreneurship Club.",
+    "tech": ["React.js", "Node.js", "MongoDB", "Express.js", "JWT"]
+  }
+]
